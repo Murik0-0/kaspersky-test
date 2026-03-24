@@ -1,0 +1,68 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Иванов Иван",
+      "email": "ivan@company.ru",
+      "group": "Руководство",
+      "phone": "+7(999)123-45-67"
+    },
+    {
+      "id": "2",
+      "name": "Петрова Анна",
+      "email": "anna@company.ru",
+      "group": "Бухгалтерия",
+      "phone": "+7(999)234-56-78"
+    },
+    {
+      "id": "3",
+      "name": "Сидоров Сергей",
+      "email": "sergey@company.ru",
+      "group": "Разработка",
+      "phone": "+7(999)345-67-89"
+    },
+    {
+      "id": "4",
+      "name": "Козлова Елена",
+      "email": "elena@company.ru",
+      "group": "Отдел кадров",
+      "phone": "+7(999)456-78-90"
+    },
+    {
+      "id": "5",
+      "name": "Михайлов Дмитрий",
+      "email": "dmitry@company.ru",
+      "group": "Разработка",
+      "phone": "+7(999)567-89-01"
+    },
+    {
+      "id": "6",
+      "name": "Новикова Ольга",
+      "email": "olga@company.ru",
+      "group": "Маркетинг",
+      "phone": "+7(999)678-90-12"
+    },
+    {
+      "id": "7",
+      "name": "Морозов Алексей",
+      "email": "alexey@company.ru",
+      "group": "",
+      "phone": "+7(996)789-01-23"
+    },
+    {
+      "name": "Мурат Унежев",
+      "email": "muratunezhev@mail.ru",
+      "group": "Разработка",
+      "phone": "+7(968)947-30-81",
+      "id": "DIa5Ftq54Pk"
+    },
+    {
+      "name": "Ренат Асканов",
+      "email": "muratunezhev@bk.ru",
+      "group": "Маркетинг",
+      "phone": "+7(968)947-38-81",
+      "id": "Eq-IGLqb2UI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -1,0 +1,29 @@
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding-top: 80px;
+}
+
+.main-content {
+  flex: 1;
+  padding: 2rem 0;
+}
+
+.footer {
+  background: var(--kaspersky-dark);
+  color: white;
+  text-align: center;
+  padding: 1.5rem 0;
+  margin-top: auto;
+}
+
+@media (max-width: 768px) {
+  .layout {
+    padding-top: 70px;
+  }
+  
+  .main-content {
+    padding: 1rem 0;
+  }
+}
